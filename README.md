@@ -24,7 +24,7 @@
 <h2 align="center">🖥️ Languages-Frameworks-Tools 🖥️</h2>
 <br/>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=linux,bash,git,docker,nginx,java,spring,python,javascript,react,next,postgres" /><br>
+    <img src="https://skillicons.dev/icons?i=java,spring,python,javascript,react,next,postgres,linux,bash,git,docker,nginx,prometheus,grafana" /><br>
 </div>
 
 <br/>
